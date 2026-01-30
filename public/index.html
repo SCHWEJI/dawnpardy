@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Retirement Dawnpardy</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Retirement Dawnpardy!</h1>
+    <p>The game where everything is made up, and the points don't matter.</p>
+    <p><em>Don't like a question? Feel free to ask your own </em>😊</p>
+  </header>
+
+  <main id="board"></main>
+
+  <div id="overlay" class="hidden">
+    <div id="overlay-card">
+      <button id="close">Close</button>
+      <div id="overlay-image-wrap">
+        <img id="overlay-image" src="" alt="boss image">
+      </div>
+      <div id="overlay-question"></div>
+    </div>
+  </div>
+
+  <!-- Double Jeopardy banner + confetti (shown on double-card click) -->
+  <div id="dj-banner" class="hidden">DAILY DOUBLE!</div>
+  <div id="confetti" aria-hidden="true"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
